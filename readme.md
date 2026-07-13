@@ -53,3 +53,5 @@ ALL TESTS PASSED.
 testbench.v:266: $finish called at 4778170000 (1ps)
 ------------------------------------------------------------
 
+# standalone
+- the picrv32 directory has the main standalone testbench, firmware to test the core in isolation of the main git repo

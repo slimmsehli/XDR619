@@ -6,3 +6,5 @@ picorv32/firmware/*.hex
 picorv32/tests/*.o 
 picorv32/tests/*.bin
 picorv32/tests/*.hex
+picorv32/*.vcd
+picorv32/*.log
