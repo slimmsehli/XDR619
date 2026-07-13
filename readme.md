@@ -1,6 +1,7 @@
 
 
 # Notes
+- This is a a 32 bits microcontoller based on the picorv32 riscv core 
 
 # Install dependencies
 - sudo apt install gtkwave iverilog verilator
